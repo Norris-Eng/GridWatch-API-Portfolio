@@ -2,6 +2,13 @@
 
 ![License](https://img.shields.io/badge/license-MIT-green)
 
+### 🛑 Architecture Archive & Acquisition Notice
+**Notice:** This repository serves as the static, historical architectural blueprint for the GridWatch US Telemetry pipeline.
+
+In May 2026, the GridWatch platform, commercial wrappers, and canonical repositories were successfully acquired by MSBG Corp to power the MeterNet infrastructure. This specific repository is maintained by the original system architect strictly as an MIT-licensed portfolio asset. It does not reflect ongoing development by MSBG Corp, and the CI/CD deployment pipelines have been intentionally disabled.
+
+---
+
 The US power grid does not expose a unified data stream. It is fractured across dozens of Independent System Operators (ISOs) and regulated Balancing Authorities, each publishing operational telemetry at varying intervals, in conflicting formats, and across different temporal horizons.
 
 GridWatch is a serverless ingestion pipeline that harmonizes this chaos. It scrapes, cleans, and standardizes real-time load (MW) and Locational Marginal Pricing (LMP) across 22 US grid regions, exposing the aggregated state via a low-latency REST API.
